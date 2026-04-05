@@ -1,10 +1,10 @@
 # Isolated Dev VM on Proxmox - macOS Ubuntu Developer Guide
 
-> A repeatable, security-first guide for spinning up an Ubuntu 24.04 development VM on Proxmox VE (PVE) and wiring it up to your Mac.
->
-> **Why bother?** npm supply chain attacks are real and getting worse. In March 2026, `axios` (one of the most widely used JavaScript packages) was compromised with a Remote Access Trojan (RAT). It ran automatically, silently, on every `npm install`. An isolated VM means malicious postinstall scripts run inside a sandbox, not on the machine with your credentials, keys, and personal data.
->
-> This guide gets you from zero to a fully configured, VS Code-connected dev VM with hardened npm defaults. Follow top to bottom. Everything after the XFCE section is optional.
+A repeatable, security-first guide for spinning up an Ubuntu 24.04 development VM on Proxmox VE (PVE) and wiring it up to your Mac.
+
+**Why bother?** npm supply chain attacks are real and getting worse. In March 2026, `axios` (one of the most widely used JavaScript packages) was compromised with a Remote Access Trojan (RAT). It ran automatically, silently, on every `npm install`. An isolated VM means malicious postinstall scripts run inside a sandbox, not on the machine with your credentials, keys, and personal data.
+
+This guide gets you from zero to a fully configured, VS Code-connected dev VM with hardened npm defaults. Follow top to bottom. Everything after the XFCE section is optional.
 
 ---
 
